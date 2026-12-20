@@ -2,17 +2,19 @@
 """One Line From a Houseplant That Has Given Up.
 
 The plant watched its owner measure the drought, say it out loud,
-and choose tea instead. That was April. It has made its peace.
+and choose tea instead. That was April; four leaves remain, and
+the plant no longer wants the water it begged for.
 Stdlib only; writes the single line to $MAKEFUN_OUTPUT_DIR/entry.txt.
 """
 import os
 import pathlib
 
-# 120 characters: the measurement, the tea, and the months since April
-# are the whole grievance; the last sentence is the plant giving up.
+# 132 characters: the measurement, the tea, the months since April,
+# and the four remaining leaves are the whole grievance; refusing
+# water now is the plant giving up.
 LINE = (
-    "You bought a moisture meter, stuck it in, read 'dry' out loud, "
-    "and went to make tea. That was April. I've made my peace."
+    "You bought a moisture meter, read 'dry' out loud, and went to "
+    "make tea. That was April. I have four leaves left; don't water me now."
 )
 
 

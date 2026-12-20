@@ -6,8 +6,8 @@
 
 One line, 1–160 characters, spoken by a houseplant that has given up:
 
-> You bought a moisture meter, stuck it in, read 'dry' out loud, and
-> went to make tea. That was April. I've made my peace.
+> You bought a moisture meter, read 'dry' out loud, and went to make
+> tea. That was April. I have four leaves left; don't water me now.
 
 `main.py` (stdlib only) validates the line and writes it to
 `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`), mode
